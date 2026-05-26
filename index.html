@@ -1,0 +1,131 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lukasz Polowski — Developer Portfolio</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0d1117; --surface: #161b22; --border: #30363d;
+      --text: #e6edf3; --muted: #8b949e; --accent: #58a6ff;
+      --green: #3fb950; --tag-bg: #1f2937;
+    }
+    body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.6; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    header { border-bottom: 1px solid var(--border); padding: 2rem 0; }
+    .container { max-width: 860px; margin: 0 auto; padding: 0 1.5rem; }
+
+    .hero { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
+    .hero-text h1 { font-size: 1.8rem; font-weight: 600; }
+    .hero-text p { color: var(--muted); margin-top: 0.4rem; }
+    .hero-links { margin-top: 0.8rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+    .btn { padding: 0.4rem 1rem; border: 1px solid var(--border); border-radius: 6px; font-size: 0.875rem; background: var(--surface); color: var(--text); }
+    .btn:hover { border-color: var(--accent); text-decoration: none; }
+
+    section { padding: 2.5rem 0; border-bottom: 1px solid var(--border); }
+    section:last-child { border-bottom: none; }
+    h2 { font-size: 1.2rem; font-weight: 600; margin-bottom: 1.2rem; color: var(--text); }
+
+    .projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 1rem; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 1.2rem; transition: border-color .2s; }
+    .card:hover { border-color: var(--accent); }
+    .card h3 { font-size: 1rem; font-weight: 600; }
+    .card h3 a { color: var(--accent); }
+    .card p { font-size: 0.875rem; color: var(--muted); margin-top: 0.4rem; }
+    .tags { margin-top: 0.8rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .tag { font-size: 0.75rem; padding: 0.2rem 0.6rem; background: var(--tag-bg); border-radius: 20px; color: var(--muted); }
+
+    .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0.6rem; }
+    .skill-group { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 0.8rem 1rem; font-size: 0.875rem; }
+    .skill-group strong { display: block; color: var(--accent); margin-bottom: 0.3rem; font-size: 0.8rem; text-transform: uppercase; letter-spacing: .05em; }
+
+    footer { padding: 2rem 0; text-align: center; color: var(--muted); font-size: 0.875rem; }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="hero">
+      <div class="hero-text">
+        <h1>Lukasz Polowski</h1>
+        <p>Python developer &mdash; bioinformatics &middot; computer vision &middot; automation</p>
+        <div class="hero-links">
+          <a class="btn" href="https://github.com/lukaszplk">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/lukasz-polowski/">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section>
+    <h2>Projects</h2>
+    <div class="projects">
+
+      <div class="card">
+        <h3><a href="https://github.com/lukaszplk/biogenetics-portfolio">biogenetics-portfolio</a></h3>
+        <p>RNA-seq differential expression, QSAR drug activity prediction, GWAS visualisation, and protein sequence feature extraction.</p>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">Biopython</span><span class="tag">scikit-learn</span><span class="tag">RNA-seq</span><span class="tag">GWAS</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3><a href="https://github.com/lukaszplk/algorithms">algorithms</a></h3>
+        <p>Graph, sorting, math and string algorithms in C++ and Python. CMake build system, 9 bug fixes documented.</p>
+        <div class="tags">
+          <span class="tag">C++</span><span class="tag">Python</span><span class="tag">CMake</span><span class="tag">Dijkstra</span><span class="tag">Sorting</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3><a href="https://github.com/lukaszplk/hand-gesture-recognition">hand-gesture-recognition</a></h3>
+        <p>Real-time finger counting using hand landmark detection. Counts raised fingers on a live webcam feed.</p>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">MediaPipe</span><span class="tag">OpenCV</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3><a href="https://github.com/lukaszplk/webcam-motion-detector">webcam-motion-detector</a></h3>
+        <p>Detects motion in a webcam feed and automatically records video clips when movement is detected.</p>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">Computer Vision</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3><a href="https://github.com/lukaszplk/time-tracker">time-tracker</a></h3>
+        <p>System-tray productivity tracker with weekly reports, session editing, and CSV export.</p>
+        <div class="tags">
+          <span class="tag">Python</span><span class="tag">PyQt5</span><span class="tag">Desktop</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-group"><strong>Languages</strong>Python &middot; C++ &middot; Java &middot; C# &middot; Dart</div>
+      <div class="skill-group"><strong>Bio / Data</strong>NumPy &middot; Pandas &middot; Biopython &middot; SciPy &middot; scikit-learn</div>
+      <div class="skill-group"><strong>Visualisation</strong>Matplotlib &middot; Seaborn &middot; Plotly</div>
+      <div class="skill-group"><strong>CV / ML</strong>OpenCV &middot; MediaPipe &middot; Keras &middot; TensorFlow</div>
+      <div class="skill-group"><strong>Tools</strong>Git &middot; CMake &middot; FastAPI &middot; Flutter &middot; PyQt5</div>
+      <div class="skill-group"><strong>Formats</strong>FASTA &middot; VCF &middot; GFF3 &middot; PDB &middot; FASTQ</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    Built with GitHub Pages &mdash; <a href="https://github.com/lukaszplk">github.com/lukaszplk</a>
+  </div>
+</footer>
+</body>
+</html>
